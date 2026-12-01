@@ -198,7 +198,11 @@ export interface GameCode {
 // 2026-11-23 re-check: Roblox API still shows "[Tower Ascension] Dungeon Lootr".
 // UrGameTips (modified Nov 15), TryHardGuides (REST, modified Nov 16) and Beebom
 // (Nov 3) list the same codes; no new code, no new expiry.
-export const CODES_LAST_CHECKED = "2026-11-23";
+// 2026-12-02 re-check: Beebom (Dec 1) prints the Tower Ascension code as UPDAT55
+// (missing E); UrGameTips lists both UPDATE55 and UPDAT55 rows; TryHardGuides (REST,
+// modified Nov 16) and ProGameGuides print UPDATE55. Spelling conflict, no in-game proof,
+// so we keep UPDATE55 and do not add UPDAT55. No other add, no expire.
+export const CODES_LAST_CHECKED = "2026-12-02";
 
 export const CODES: GameCode[] = [
   { code: "UPDATE55", reward: "25 Lucky Spin + 3 Aspect Gem", status: "active", note: "Tower Ascension update code. TryHardGuides + UrGameTips + ProGameGuides list the same reward; not tested in-game by us." },
