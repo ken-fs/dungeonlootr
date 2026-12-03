@@ -191,3 +191,4 @@ GSC 出现 pt/es 语种国家展示 → i18n Phase 1 优先级上调
 - **模板修正**：单位页 Method 改由 `verified` 判定，不再因存在 steps 就误标 Confirmed；武器条目使用 `kind: "weapon"`，不暗示它们已进入职业榜。
 - **验证**：`pnpm build` 通过，48 个单位路由及 3 个新 sitemap URL 均生成；改动文件 ESLint 通过；3 页桌面 / 手机均 200、无 JS 错误或横向溢出。
 - **仍等来源**：Denji 固定掉落与精确刷本次数、Megumin 出率 / 0/68、Kurumi 完整路线。未获第二个创作者或游戏内面板前，保持页面现有的未确认标注。
+- **12-03 复查**：3 页仍未收录（denji / megumin = Discovered - currently not indexed，kurumi = URL is unknown，三页都从没被抓过），已再推一次 Indexing API。全站 11-03～12-01 每天 0–4 展示、28 天总点击 2，站已基本没有搜索流量 → 停止投入，只保留 autopilot 码监控，不再为单位页做收录动作。
