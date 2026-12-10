@@ -202,7 +202,11 @@ export interface GameCode {
 // (missing E); UrGameTips lists both UPDATE55 and UPDAT55 rows; TryHardGuides (REST,
 // modified Nov 16) and ProGameGuides print UPDATE55. Spelling conflict, no in-game proof,
 // so we keep UPDATE55 and do not add UPDAT55. No other add, no expire.
-export const CODES_LAST_CHECKED = "2026-12-02";
+// 2026-12-10 re-check: Beebom (Dec 1), UrGameTips (December 2026) and TryHardGuides (REST,
+// modified Nov 16) list the same codes as ours. UPDAT55 still conflicts with UPDATE55
+// (Beebom + UrGameTips print UPDAT55, TryHard + ProGameGuides print UPDATE55); no in-game
+// proof, so nothing added. No new code, no new expiry.
+export const CODES_LAST_CHECKED = "2026-12-10";
 
 export const CODES: GameCode[] = [
   { code: "UPDATE55", reward: "25 Lucky Spin + 3 Aspect Gem", status: "active", note: "Tower Ascension update code. TryHardGuides + UrGameTips + ProGameGuides list the same reward; not tested in-game by us." },
