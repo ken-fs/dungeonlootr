@@ -209,7 +209,7 @@ export interface GameCode {
 // 2026-12-11 re-check: Beebom (Dec 1), UrGameTips (December 2026) and TryHardGuides (REST,
 // modified Nov 16) list the same codes as ours; Roblox API still shows the Tower Ascension
 // build (updated 2026-11-23). UPDAT55 vs UPDATE55 conflict unchanged. No add, no expire.
-export const CODES_LAST_CHECKED = "2026-12-13";
+export const CODES_LAST_CHECKED = "2026-12-14";
 
 export const CODES: GameCode[] = [
   { code: "UPDATE55", reward: "25 Lucky Spin + 3 Aspect Gem", status: "active", note: "Tower Ascension update code. TryHardGuides + UrGameTips + ProGameGuides list the same reward; not tested in-game by us." },
