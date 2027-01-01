@@ -209,9 +209,14 @@ export interface GameCode {
 // 2026-12-11 re-check: Beebom (Dec 1), UrGameTips (December 2026) and TryHardGuides (REST,
 // modified Nov 16) list the same codes as ours; Roblox API still shows the Tower Ascension
 // build (updated 2026-11-23). UPDAT55 vs UPDATE55 conflict unchanged. No add, no expire.
-export const CODES_LAST_CHECKED = "2026-12-29";
+export const CODES_LAST_CHECKED = "2027-01-01";
 
 export const CODES: GameCode[] = [
+  // ZERO: TryHardGuides (Dec 29) and Kodegg (Dec 30). Full rewards from TryHardGuides.
+  { code: "UPDATEZERO", reward: "10 Normal Spins + 10 Lucky Spins + 5,000 Coins", status: "active" },
+  { code: "FROSTFALL", reward: "10 Normal Spins + 2 EXP Potions", status: "active" },
+  { code: "FRESHSTART", reward: "5,000 Coins + 10 Reforge Stones + 5 Protection Scrolls", status: "active", note: "Kodegg only lists the scrolls. TryHardGuides also lists coins and stones." },
+  { code: "XMAS2026", reward: "25 Normal Spins + 15 Lucky Spins + 10,000 Coins + 2 EXP Potions", status: "active", note: "Both sources list coins and potions. Only TryHardGuides lists the spins." },
   { code: "UPDATE55", reward: "25 Lucky Spin + 3 Aspect Gem", status: "active", note: "Tower Ascension update code. TryHardGuides + UrGameTips + ProGameGuides list the same reward; not tested in-game by us." },
   { code: "TOWERASCENSION", reward: "10 Lucky Spin + 5 Exotic Ingot", status: "active", note: "Tower Ascension update code. TryHardGuides + UrGameTips + ProGameGuides list the same reward; not tested in-game by us." },
   { code: "PHANTOMVAULT", reward: "3 Perfect Reforge Stone + 3 Spirit Prism", status: "active", note: "Tower Ascension update code. TryHardGuides + UrGameTips + ProGameGuides list the same reward; not tested in-game by us." },
