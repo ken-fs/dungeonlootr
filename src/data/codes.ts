@@ -209,7 +209,7 @@ export interface GameCode {
 // 2026-12-11 re-check: Beebom (Dec 1), UrGameTips (December 2026) and TryHardGuides (REST,
 // modified Nov 16) list the same codes as ours; Roblox API still shows the Tower Ascension
 // build (updated 2026-11-23). UPDAT55 vs UPDATE55 conflict unchanged. No add, no expire.
-export const CODES_LAST_CHECKED = "2027-01-01";
+export const CODES_LAST_CHECKED = "2027-01-02";
 
 export const CODES: GameCode[] = [
   // ZERO: TryHardGuides (Dec 29) and Kodegg (Dec 30). Full rewards from TryHardGuides.
